@@ -1,0 +1,16 @@
+# Texas Red Hots Patties
+
+- 1.5 lbs pork butt, ground (aim for a 70/30 meat-to-fat ratio)
+- 1.5 tbsp hot paprika (for the signature red color)
+- 1 tsp cayenne pepper (use 2 tsp if you want serious heat)
+- 1 tsp crushed red pepper flakes
+- 1.5 tsp coarse kosher salt
+- 1 tsp black pepper coarsely cracked1 tsp garlic powder
+- 0.5 tsp mustard powder
+- 0.5 tsp ground coriander
+
+-----
+
+I used more seasoning than it originally called for. Probably the recipe above for 1.25lbs pork butt
+
+One grind, small holes 
