@@ -8,9 +8,13 @@
 - 1 tsp cayenne pepper (use 2 tsp if you want serious heat)
 - 1 tsp crushed red pepper flakes
 - 1.5 tsp coarse kosher salt
-- 1 tsp black pepper coarsely cracked1 tsp garlic powder
-- 0.5 tsp mustard powder
-- 0.5 tsp ground coriander
+- 1 tsp black pepper coarsely cracked
+- 1 tsp garlic powder
+- 1 tsp dried onion
+- 0.5 tsp mustard seeds
+- 0.5 tsp whole coriander
+
+*grind spices before adding to meat*
 
 -----
 
